@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-currency-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_currency_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Currency` `Finance`
 
 ## 🚀 طريقة التشغيل
