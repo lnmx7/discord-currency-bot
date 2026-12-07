@@ -2,7 +2,7 @@
 
 > Converts an amount between two currencies with /convert using approximate exchange rates, cached for an hour to avoid repeated requests.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-currency-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_currency_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/discord-currency-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/discord_currency_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -27,6 +27,6 @@
 بوت يحوّل مبلغاً من عملة إلى أخرى بأمر /convert بأسعار صرف تقريبية، ويخزن الأسعار مؤقتاً ساعة كاملة حتى لا يكرر الطلبات على الخدمة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-currency-bot/releases)
